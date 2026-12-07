@@ -40,3 +40,5 @@ configured). Any push to `main` deploys automatically.
 
 All rights reserved. Content is offered for reflection and entertainment;
 numerology and astrology are symbolic traditions, not sciences.
+
+All articles: https://zouhourab1996-stack.github.io/site-directory/
